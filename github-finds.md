@@ -14,9 +14,11 @@ Open-source projects collected on 2026-12-15, grouped by purpose. Each was check
 
 - [skills](https://github.com/xiaxun667/skills) — public Agent Skills examples.
 - [agent-skills](https://github.com/xiaxun667/agent-skills) — production-grade engineering skills for agents.
+- [OpenMausBot](https://github.com/xiaxun667/OpenMausBot) — open-source agent bot; kept as a source of capability ideas, not installed directly.
 
 Useful ideas from these are reimplemented safely rather than installed directly.
 
 ## For design and aesthetics
 
 - [awesome-design-md](https://github.com/xiaxun667/awesome-design-md) — design-system analyses that can inform layout, typography and colour choices.
+- [astryx](https://github.com/xiaxun667/astryx) — Meta's agent-friendly design system, kept for design reference.
