@@ -1,0 +1,22 @@
+# GitHub Finds
+
+Open-source projects collected on 2026-12-15, grouped by purpose. Each was checked before being forked; forks keep the default name and default branch only.
+
+## For study
+
+- [word-atlas](https://github.com/xiaxun667/word-atlas) — IELTS vocabulary with British/American pronunciation and spaced repetition.
+- [awesome-ielts](https://github.com/xiaxun667/awesome-ielts) — IELTS practice, tools, vocabulary apps, podcasts and channels in one list.
+- [PythonDataScienceHandbook](https://github.com/xiaxun667/PythonDataScienceHandbook) — Python data science handbook as Jupyter notebooks.
+- [Data-Science-For-Beginners](https://github.com/xiaxun667/Data-Science-For-Beginners) — a 10-week, 20-lesson data science course.
+- [data-science-ipython-notebooks](https://github.com/xiaxun667/data-science-ipython-notebooks) — data science notebooks, including deep learning examples.
+
+## For improving agent capability
+
+- [skills](https://github.com/xiaxun667/skills) — public Agent Skills examples.
+- [agent-skills](https://github.com/xiaxun667/agent-skills) — production-grade engineering skills for agents.
+
+Useful ideas from these are reimplemented safely rather than installed directly.
+
+## For design and aesthetics
+
+- [awesome-design-md](https://github.com/xiaxun667/awesome-design-md) — design-system analyses that can inform layout, typography and colour choices.
